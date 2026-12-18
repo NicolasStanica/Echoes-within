@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Rooms_tests"
-run/main_scene="uid://d4f6gih4igvtw"
+run/main_scene="uid://cas4g06eoleye"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 

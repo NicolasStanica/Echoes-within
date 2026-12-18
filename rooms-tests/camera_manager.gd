@@ -16,3 +16,4 @@ func _process(delta: float) -> void:
 		if cam_id >= cameras.size():
 			cam_id = 0
 		cameras[cam_id].current = true
+		print ("hi")
